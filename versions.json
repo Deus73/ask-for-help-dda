@@ -69,5 +69,13 @@
     "date": "2026-11-28",
     "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/support-lite-v0.1.70",
     "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/support-lite-v0.1.70/SUPPORT-LITE-0.1.70.apk"
+  },
+  "tv": {
+    "version": "0.3.58",
+    "code": 66,
+    "title": "DDA TV Receiver 0.3.58",
+    "date": "2026-11-28",
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/tv-v0.3.58",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.58/DDA-TV-RECEIVER-0.3.58.apk"
   }
 }
