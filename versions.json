@@ -77,5 +77,32 @@
     "date": "2026-11-28",
     "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/tv-v0.3.58",
     "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.58/DDA-TV-RECEIVER-0.3.58.apk"
+  },
+  "android_tv": {
+    "version": "0.3.229",
+    "code": 237,
+    "title": "DDA TV Receiver 0.3.229",
+    "date": "2026-12-07",
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/tv-v0.3.229",
+    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.229/DDA-TV-RECEIVER-0.3.229.apk",
+    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.229/DDA-TV-RECEIVER-0.3.229-arm64-v8a.apk",
+    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.229/DDA-TV-RECEIVER-0.3.229-armeabi-v7a.apk",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.229/DDA-TV-RECEIVER-0.3.229.apk"
+  },
+  "mecum_lite": {
+    "version": "0.1.244",
+    "code": 245,
+    "title": "Mecum Lite 0.1.244",
+    "date": "2026-12-07",
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/ask-for-me-lite-v0.1.244",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/ask-for-me-lite-v0.1.244/ASK-FOR-ME-LITE-0.1.244.apk"
+  },
+  "support_lite": {
+    "version": "0.1.241",
+    "code": 242,
+    "title": "Support Lite 0.1.241",
+    "date": "2026-12-07",
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/support-lite-v0.1.241",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/support-lite-v0.1.241/SUPPORT-LITE-0.1.241.apk"
   }
 }
