@@ -104,5 +104,13 @@
     "date": "2026-12-07",
     "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/support-lite-v0.1.241",
     "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/support-lite-v0.1.241/SUPPORT-LITE-0.1.241.apk"
+  },
+  "loaner_admin": {
+    "version": "0.1.0",
+    "code": 1,
+    "title": "DDA Loaner Admin 0.1.0",
+    "date": "2026-12-07",
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/loaner-admin-v0.1.0",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/loaner-admin-v0.1.0/DDA-LOANER-ADMIN-0.1.0.apk"
   }
 }
