@@ -1,25 +1,25 @@
 {
   "android_customer": {
-    "version": "0.27.231",
-    "code": 266,
-    "title": "ASK FOR HELP 0.27.231",
+    "version": "0.27.232",
+    "code": 267,
+    "title": "ASK FOR HELP 0.27.232",
     "date": "2026-12-07",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/v0.27.231",
-    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.231/ASK-HELP-DDA-0.27.231.apk",
-    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.231/ASK-HELP-DDA-0.27.231-arm64-v8a.apk",
-    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.231/ASK-HELP-DDA-0.27.231-armeabi-v7a.apk",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.231/ASK-HELP-DDA-0.27.231.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/v0.27.232",
+    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.232/ASK-HELP-DDA-0.27.232.apk",
+    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.232/ASK-HELP-DDA-0.27.232-arm64-v8a.apk",
+    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.232/ASK-HELP-DDA-0.27.232-armeabi-v7a.apk",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.232/ASK-HELP-DDA-0.27.232.apk"
   },
   "android_staff": {
-    "version": "0.21.231",
-    "code": 258,
-    "title": "DDA SUPPORT 0.21.231",
+    "version": "0.21.232",
+    "code": 259,
+    "title": "DDA SUPPORT 0.21.232",
     "date": "2026-12-07",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/staff-v0.21.231",
-    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.231/DDA-SUPPORT-0.21.231.apk",
-    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.231/DDA-SUPPORT-0.21.231-arm64-v8a.apk",
-    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.231/DDA-SUPPORT-0.21.231-armeabi-v7a.apk",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.231/DDA-SUPPORT-0.21.231.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/staff-v0.21.232",
+    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.232/DDA-SUPPORT-0.21.232.apk",
+    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.232/DDA-SUPPORT-0.21.232-arm64-v8a.apk",
+    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.232/DDA-SUPPORT-0.21.232-armeabi-v7a.apk",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.232/DDA-SUPPORT-0.21.232.apk"
   },
   "windows": {
     "version": "0.1.3",
