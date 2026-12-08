@@ -112,5 +112,13 @@
     "date": "2026-12-07",
     "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/loaner-admin-v0.1.1",
     "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/loaner-admin-v0.1.1/DDA-LOANER-ADMIN-0.1.1.apk"
+  },
+  "live_transit": {
+    "version": "1.0.25",
+    "code": 25,
+    "title": "DDA Live Transit 1.0.25",
+    "date": "2026-12-07",
+    "page": "https://github.com/Deus73/DDA-Live-Transit/releases/tag/v1.0.25",
+    "download": "https://github.com/Deus73/DDA-Live-Transit/releases/download/v1.0.25/dda-live-transit-v1.0.25.apk"
   }
 }
