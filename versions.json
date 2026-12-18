@@ -1,49 +1,49 @@
 {
   "android_customer": {
-    "version": "0.27.414",
-    "code": 449,
-    "title": "ASK FOR HELP 0.27.414",
+    "version": "0.27.415",
+    "code": 450,
+    "title": "ASK FOR HELP 0.27.415",
     "date": "2026-12-18",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/v0.27.414",
-    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.414/ASK-HELP-DDA-0.27.414.apk",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.414/ASK-HELP-DDA-0.27.414.apk",
-    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.414/ASK-HELP-DDA-0.27.414-arm64-v8a.apk",
-    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.414/ASK-HELP-DDA-0.27.414-armeabi-v7a.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/v0.27.415",
+    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.415/ASK-HELP-DDA-0.27.415.apk",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.415/ASK-HELP-DDA-0.27.415.apk",
+    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.415/ASK-HELP-DDA-0.27.415-arm64-v8a.apk",
+    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/v0.27.415/ASK-HELP-DDA-0.27.415-armeabi-v7a.apk"
   },
   "android_staff": {
-    "version": "0.21.414",
-    "code": 441,
-    "title": "DDA SUPPORT 0.21.414",
+    "version": "0.21.415",
+    "code": 442,
+    "title": "DDA SUPPORT 0.21.415",
     "date": "2026-12-18",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/staff-v0.21.414",
-    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.414/DDA-SUPPORT-0.21.414.apk",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.414/DDA-SUPPORT-0.21.414.apk",
-    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.414/DDA-SUPPORT-0.21.414-arm64-v8a.apk",
-    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.414/DDA-SUPPORT-0.21.414-armeabi-v7a.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/staff-v0.21.415",
+    "universal": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.415/DDA-SUPPORT-0.21.415.apk",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.415/DDA-SUPPORT-0.21.415.apk",
+    "arm64": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.415/DDA-SUPPORT-0.21.415-arm64-v8a.apk",
+    "armv7": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/staff-v0.21.415/DDA-SUPPORT-0.21.415-armeabi-v7a.apk"
   },
   "android_tv_receiver": {
-    "version": "0.3.411",
-    "code": 419,
-    "title": "DDA TV Receiver 0.3.411",
+    "version": "0.3.412",
+    "code": 420,
+    "title": "DDA TV Receiver 0.3.412",
     "date": "2026-12-18",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/tv-v0.3.411",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.411/DDA-TV-RECEIVER-0.3.411.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/tv-v0.3.412",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/tv-v0.3.412/DDA-TV-RECEIVER-0.3.412.apk"
   },
   "android_ask_for_me_lite": {
-    "version": "0.1.426",
-    "code": 427,
-    "title": "ASK FOR ME LITE 0.1.426",
+    "version": "0.1.427",
+    "code": 428,
+    "title": "ASK FOR ME LITE 0.1.427",
     "date": "2026-12-18",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/ask-for-me-lite-v0.1.426",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/ask-for-me-lite-v0.1.426/ASK-FOR-ME-LITE-0.1.426.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/ask-for-me-lite-v0.1.427",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/ask-for-me-lite-v0.1.427/ASK-FOR-ME-LITE-0.1.427.apk"
   },
   "android_support_lite": {
-    "version": "0.1.423",
-    "code": 424,
-    "title": "SUPPORT LITE 0.1.423",
+    "version": "0.1.424",
+    "code": 425,
+    "title": "SUPPORT LITE 0.1.424",
     "date": "2026-12-18",
-    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/support-lite-v0.1.423",
-    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/support-lite-v0.1.423/SUPPORT-LITE-0.1.423.apk"
+    "page": "https://github.com/Deus73/digital-dope-support-downloads/releases/tag/support-lite-v0.1.424",
+    "download": "https://github.com/Deus73/digital-dope-support-downloads/releases/download/support-lite-v0.1.424/SUPPORT-LITE-0.1.424.apk"
   },
   "loaner_admin": {
     "version": "0.1.1",
